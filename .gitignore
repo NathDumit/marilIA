@@ -13,3 +13,7 @@ dist/
 *.key
 .venv/
 venv/
+
+# Segurança e caches
+__pycache__/
+*.pyc
